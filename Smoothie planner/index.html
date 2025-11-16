@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Smoothie Machine</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>The Smoothie Machine</h1>
+
+<form id="smoothieForm">
+
+    <!-- Smoothie Size -->
+    <label>Choose Size:</label>
+    <select id="size">
+        <option>Small</option>
+        <option>Medium</option>
+        <option>Large</option>
+    </select>
+
+    <!-- Base Liquid -->
+    <label>Choose Base:</label>
+    <select id="base">
+        <option>Milk</option>
+        <option>Almond Milk</option>
+        <option>Yogurt</option>
+        <option>Orange Juice</option>
+        <option>Water</option>
+    </select>
+
+    <!-- Ingredients -->
+    <label>Ingredients:</label>
+    <div>
+        <input type="checkbox" value="Strawberry" class="ingredient"> Strawberry
+        <input type="checkbox" value="Banana" class="ingredient"> Banana
+        <input type="checkbox" value="Mango" class="ingredient"> Mango
+        <input type="checkbox" value="Blueberry" class="ingredient"> Blueberry
+        <input type="checkbox" value="Protein Powder" class="ingredient"> Protein Powder
+    </div>
+
+    <!-- Sweetness -->
+    <label>Sweetness Level:</label>
+    <select id="sweetness">
+        <option>No Sugar</option>
+        <option>Less Sweet</option>
+        <option>Normal</option>
+        <option>Extra Sweet</option>
+    </select>
+
+    <!-- Toppings -->
+    <label>Toppings:</label>
+    <div>
+        <input type="checkbox" value="Chia Seeds" class="topping"> Chia Seeds
+        <input type="checkbox" value="Nuts" class="topping"> Nuts
+        <input type="checkbox" value="Whipped Cream" class="topping"> Whipped Cream
+    </div>
+
+    <button type="button" id="orderBtn">Order Smoothie</button>
+</form>
+
+<!-- Output Section -->
+<h2>Your Smoothie:</h2>
+<div id="output"></div>
+
+<script src="script.js"></script>
+</body>
+</html>
